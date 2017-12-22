@@ -1,12 +1,14 @@
 Bienvenido a la wiki de **simple-data-store**
 
+**Es un servidor de código abierto para compartir información (geoespacial o no)**
+
 Aquí encontrarás información relevante sobre el proyecto.
 
 ¿Qué es?
 
 ¿Qué no es?
 
-¿Casos de uso?
+Casos de uso
 
 Documentación detallada de la API 
 
