@@ -6,4 +6,4 @@ La API de acceso estará securizada, posibilitando la compartición de datos de 
 
 La principal motivación del proyecto es hacer accesible datos (geográficos o no) de una manera sencilla, para ser consumidos (crear, leer, modificar y borrar) por el mayor número de entornos posible, para lo cual se establecen protocolos y formatos de datos que respeten los estándares actuales.
 
-Por ejemplo sería relativamente simple mantener en el almacén un conjunto de capas geográficas (en formato geojson por ejemplo) y ser consumidas por diversos clientes como Openlayers, Leaflet, etc. a través de una simple URL.
+Por ejemplo sería relativamente simple mantener en el almacén un conjunto de capas geográficas (en formato geojson por ejemplo) y ser consumidas por diversos clientes como Openlayers, Leaflet, etc. a través de una simple URL. Podría ser un buen complemento para un SIG.
